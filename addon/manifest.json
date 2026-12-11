@@ -1,7 +1,7 @@
 {
   "manifest_version": 2,
   "name": "A tan for Thunderbird",
-  "version": "1.5.0",
+  "version": "1.5.1",
   "description": "The warm, sandy palette of the Code with a tan VS Code theme, for all of Thunderbird: toolbars, folder and message lists, calendar, address book, settings and the message body.",
   "author": "bimbo1989",
   "homepage_url": "https://github.com/bimbo1989/thunderbird-with-a-tan",
@@ -14,7 +14,8 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "with-a-tan@bimbo1989",
-      "strict_min_version": "128.0"
+      "strict_min_version": "128.0",
+      "strict_max_version": "162.*"
     }
   },
   "permissions": [
