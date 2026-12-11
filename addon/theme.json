@@ -1,0 +1,43 @@
+{
+  "colors": {
+    "frame": "#ddd6c1",
+    "frame_inactive": "#d9d2c2",
+    "tab_background_text": "#584c27",
+    "tab_background_separator": "#c9c1ab",
+    "tab_selected": "#fdf6e3",
+    "tab_text": "#073642",
+    "tab_line": "#b58900",
+    "tab_loading": "#b58900",
+    "toolbar": "#eee8d5",
+    "toolbar_text": "#586e75",
+    "toolbar_top_separator": "#ddd6c1",
+    "toolbar_bottom_separator": "#ddd6c1",
+    "toolbar_vertical_separator": "#d3cbb7",
+    "toolbar_field": "#fdf6e3",
+    "toolbar_field_text": "#073642",
+    "toolbar_field_border": "#d3af86",
+    "toolbar_field_focus": "#fffbf2",
+    "toolbar_field_text_focus": "#073642",
+    "toolbar_field_border_focus": "#b58900",
+    "toolbar_field_highlight": "#dfca88",
+    "toolbar_field_highlight_text": "#073642",
+    "button_background_hover": "rgba(223, 202, 136, 0.45)",
+    "button_background_active": "rgba(223, 202, 136, 0.8)",
+    "icons": "#584c27",
+    "icons_attention": "#b58900",
+    "sidebar": "#fdf6e3",
+    "sidebar_text": "#073642",
+    "sidebar_border": "#ddd6c1",
+    "sidebar_highlight": "#dfca88",
+    "sidebar_highlight_text": "#073642",
+    "popup": "#eee8d5",
+    "popup_text": "#586e75",
+    "popup_border": "#d3af86",
+    "popup_highlight": "#dfca88",
+    "popup_highlight_text": "#073642"
+  },
+  "properties": {
+    "color_scheme": "light",
+    "content_color_scheme": "light"
+  }
+}

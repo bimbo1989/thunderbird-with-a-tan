@@ -1,0 +1,101 @@
+/* A tan for Thunderbird.
+ * Colors the parts of Thunderbird a theme cannot reach: the spaces toolbar, the message list,
+ * the conversation summary, Settings, Add-ons, the address book, chat, calendar dialogs, the message body,
+ * and turns checkboxes and radio buttons brown.
+ * Palette: https://github.com/bimbo1989/code-with-a-tan
+ */
+
+/* Thunderbird's own windows and pages: the main window, the 3-pane view, the message view,
+ * the conversation summary, Settings, Add-ons, Account Settings, the address book and
+ * the calendar's dialogs.
+ * !important is needed because a user sheet's plain rules lose to Thunderbird's own. */
+@-moz-document url-prefix("chrome://messenger/"), url-prefix("chrome://calendar/"), url-prefix("about:3pane"), url-prefix("about:message"), url-prefix("about:preferences"), url-prefix("about:addons"), url-prefix("about:accountsettings"), url-prefix("about:addressbook") {
+  :root {
+    /* Checkboxes, radio buttons, toggles and primary buttons: brown instead of the system blue */
+    accent-color: #7a5a2a !important;
+    --color-accent-primary: #7a5a2a !important;
+    --color-accent-primary-hover: #6a4c22 !important;
+    --color-accent-primary-active: #5a3f1b !important;
+
+    /* Dialogs, such as an event's summary */
+    --dialog-background-color: #fdf6e3 !important;
+
+    /* The chat tab */
+    --imbox-selected-background-color: #fdf6e3 !important;
+
+    --color-surface-base-light: #fdf6e3 !important;
+    --color-surface-subtle-light: #f6efdc !important;
+    --color-surface-raised-light: #fffbf2 !important;
+    --color-surface-lower-light: #ddd6c1 !important;
+    --color-surface-deep-light: #d3cbb7 !important;
+    --color-surface-border-light: #ddd6c1 !important;
+    --color-surface-border-intense-light: #a89f86 !important;
+
+    /* Thunderbird's layout grays, from the page (0) to the darkest fill (4) */
+    --layout-background-0: #fdf6e3 !important;
+    --layout-background-1: #eee8d5 !important;
+    --layout-background-2: #e6dfca !important;
+    --layout-background-3: #ddd6c1 !important;
+    --layout-background-4: #d3cbb7 !important;
+
+    /* Pages such as Settings and Add-ons */
+    --background-color-canvas: #fdf6e3 !important;
+    --background-color-box: #fffbf2 !important;
+
+    /* The spaces toolbar on the left */
+    --spaces-bg-color: #ddd6c1 !important;
+    --spaces-bg-image: none !important;
+  }
+
+  /* The chat tab's placeholder ("No chat account set up") paints the system field color */
+  .im-placeholder-screen {
+    background-color: #fdf6e3 !important;
+  }
+
+  /* Calendar views: weekend columns, today on a weekend, week numbers in the month view */
+  :root {
+    --viewWeekendBackground: #f3ecd8 !important;
+    --viewTodayWeekendBackground: #efe3c2 !important;
+    --viewMonthWeekLabelBackground: #e6dfca !important;
+  }
+
+  /* Lists with alternating rows, such as the calendar's list of upcoming events */
+  treechildren::-moz-tree-row(multicol, odd) {
+    background-color: #f6efdc !important;
+  }
+
+  /* The small month calendar: the month and year boxes, today, week numbers */
+  calendar-minimonth {
+    --mmMainBackground: transparent !important;
+    --mmMainBorderColor: #ddd6c1 !important;
+    --mmBoxBackground: #eee8d5 !important;
+    --mmBoxBorderColor: #ddd6c1 !important;
+    --mmBoxItemColor: #ddd6c1 !important;
+    --mmDayWeekColor: #8d8464 !important;
+    --mmDayTodayBackground: #e6dfca !important;
+  }
+}
+
+/* Calendar windows paint the system dialog color on the window itself */
+@-moz-document url-prefix("chrome://calendar/") {
+  :root {
+    background-color: #fdf6e3 !important;
+  }
+}
+
+/* The column of categories on the left of Settings, Add-ons and Account Settings */
+@-moz-document url-prefix("about:preferences"), url-prefix("about:addons"), url-prefix("about:accountsettings") {
+  :root {
+    --sidebar-background-color: #eee8d5 !important;
+    --sidebar-background: #eee8d5 !important;
+  }
+}
+
+/* The message body. Plain rules: an email that sets its own colors keeps them,
+ * the others (plain text and simple HTML) get the paper color. */
+@-moz-document url-prefix("imap:"), url-prefix("imap-message:"), url-prefix("mailbox:"), url-prefix("mailbox-message:"), url-prefix("news:"), url-prefix("news-message:"), url-prefix("ews:"), url-prefix("owa:") {
+  html {
+    background-color: #fdf6e3;
+    color: #073642;
+  }
+}
